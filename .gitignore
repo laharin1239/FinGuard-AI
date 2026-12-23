@@ -4,5 +4,5 @@ __pycache__/
 *.py[cod]
 .env
 data/*.sqlite*
-evaluation/results.json
+evaluation/*results*.json
 
