@@ -1,0 +1,18 @@
+[
+  {
+    "id": "POL-001",
+    "title": "Chargeback monitoring",
+    "text": "Monitor a merchant when its chargeback rate rises materially compared with its earlier period or exceeds 1 percent. A rate is chargebacks divided by settled payments."
+  },
+  {
+    "id": "POL-002",
+    "title": "Shared device review",
+    "text": "A device linked to multiple customer accounts may warrant manual review when those accounts also share transactions with the same merchant. Shared-device linkage alone is not proof of fraud."
+  },
+  {
+    "id": "POL-003",
+    "title": "Human decision requirement",
+    "text": "Risk analytics are decision support only. Do not automatically block or label a customer based only on a statistical signal or a graph connection."
+  }
+]
+
